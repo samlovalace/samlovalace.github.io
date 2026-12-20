@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://samlovalace.github.io/sitemap.xml
